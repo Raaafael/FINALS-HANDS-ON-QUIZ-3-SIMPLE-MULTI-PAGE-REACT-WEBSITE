@@ -1,0 +1,149 @@
+/* src/style.css */
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #fff3e6, #ffe0c7);
+}
+
+/* TOP NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #8b4513;
+  padding: 12px 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+
+.nav-right {
+  display: flex;
+  gap: 5px;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-right a:hover {
+  background: white;
+  color: #8b4513;
+}
+
+/* Container */
+.container {
+  text-align: center;
+}
+
+/* Header (optional below nav content) */
+header {
+  background: #a0522d;
+  color: white;
+  padding: 25px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 45px;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+/* Card Layout */
+.card {
+  width: 70%;
+  margin: 40px auto;
+  background: #f3e0ca;
+  padding: 30px;
+  border-radius: 15px;
+  
+}
+
+/* Text */
+.card h2 {
+  color: #8b4513;
+  font-size: 32px;
+}
+
+.card p {
+  font-size: 18px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Menu Section */
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.menu-card {
+  background: #fff0e0;
+  width: 220px;
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.menu-card:hover {
+  transform: scale(1.05);
+}
+
+.menu-card h3 {
+  color: #8b4513;
+}
+
+/* Image */
+.hero-image {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.contact-box {
+  background: #fff0e0;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  text-align: left;
+  width: fit-content;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.note {
+  margin-top: 15px;
+  font-style: italic;
+  color: #8b4513;
+}
